@@ -1,0 +1,9 @@
+Coloca aqui el archivo mysql-connector-j-8.4.0.jar
+
+Descargalo desde el repositorio oficial de Maven Central:
+https://repo1.maven.org/maven2/com/mysql/mysql-connector-j/8.4.0/mysql-connector-j-8.4.0.jar
+
+(Es el driver JDBC oficial de Oracle/MySQL, necesario para que la
+aplicacion Java pueda conectarse a MySQL/XAMPP. No es un paquete de
+Maven en si mismo, es solo un archivo .jar que se referencia por
+classpath, igual que cualquier otra libreria.)

@@ -1,0 +1,11 @@
+bin/
+*.class
+lib/*.jar
+extracto_*.txt
+respaldo_movimientos.dat
+target/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml

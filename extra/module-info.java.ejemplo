@@ -1,0 +1,19 @@
+/**
+ * Descriptor del modulo de la aplicacion de inventario (ejemplo, no se usa
+ * en la compilacion normal del proyecto).
+ * Tema: The Module System / Migrating to a Modular Application.
+ */
+module com.inventario.app {
+    requires transitive java.sql;
+
+    exports com.inventario.app;
+    exports com.inventario.app.modelo;
+    exports com.inventario.app.modelo.excepciones;
+    exports com.inventario.app.modelo.persistencia;
+    exports com.inventario.app.modelo.servicio;
+    exports com.inventario.app.modelo.concurrencia;
+    exports com.inventario.app.modelo.io;
+    exports com.inventario.app.vista;
+    exports com.inventario.app.controlador;
+    exports com.inventario.app.i18n;
+}
